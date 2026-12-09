@@ -1,0 +1,902 @@
+{
+ "DocumentTitle": {
+  "Value": "December 2099 Security Updates"
+ },
+ "DocumentType": {
+  "Value": "Security Update"
+ },
+ "DocumentTracking": {
+  "Identification": {
+   "ID": {
+    "Value": "2099-Dec"
+   },
+   "Alias": {
+    "Value": "2099-Dec"
+   }
+  },
+  "Status": 2,
+  "Version": "1.0",
+  "InitialReleaseDate": "2099-12-08T08:00:00Z",
+  "CurrentReleaseDate": "2099-12-08T08:00:00Z"
+ },
+ "ProductTree": {
+  "FullProductName": [
+   {
+    "ProductID": "100",
+    "Value": "Windows Server 2025"
+   },
+   {
+    "ProductID": "101",
+    "Value": "Windows Server 2022"
+   },
+   {
+    "ProductID": "102",
+    "Value": "Windows 11 Version 24H2 for x64-based Systems"
+   },
+   {
+    "ProductID": "103",
+    "Value": "Windows 10 Version 22H2 for x64-based Systems"
+   },
+   {
+    "ProductID": "104",
+    "Value": "Windows Server 2019"
+   },
+   {
+    "ProductID": "200",
+    "Value": "Microsoft Exchange Server 2019 Cumulative Update 15"
+   },
+   {
+    "ProductID": "300",
+    "Value": "Microsoft Office LTSC 2024"
+   },
+   {
+    "ProductID": "400",
+    "Value": "Microsoft Edge (Chromium-based)"
+   }
+  ]
+ },
+ "Vulnerability": [
+  {
+   "Title": {
+    "Value": "Windows Example Service Remote Code Execution Vulnerability"
+   },
+   "Notes": [
+    {
+     "Title": "Categories Mapping",
+     "Type": 7,
+     "Ordinal": "20",
+     "Value": "Windows Example Service"
+    }
+   ],
+   "CVE": "CVE-2099-0001",
+   "ProductStatuses": [
+    {
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "Type": 3
+    }
+   ],
+   "Threats": [
+    {
+     "Description": {
+      "Value": "Remote Code Execution"
+     },
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "Type": 0,
+     "DateSpecified": false
+    },
+    {
+     "Description": {
+      "Value": "Critical"
+     },
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "Type": 3,
+     "DateSpecified": false
+    },
+    {
+     "Description": {
+      "Value": "Publicly Disclosed:No;Exploited:Yes;Latest Software Release:Exploitation Detected;DOS:N/A"
+     },
+     "ProductID": [],
+     "Type": 1,
+     "DateSpecified": false
+    }
+   ],
+   "CVSSScoreSets": [
+    {
+     "BaseScore": 9.8,
+     "TemporalScore": 8.9,
+     "Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ]
+    }
+   ],
+   "Remediations": [
+    {
+     "Description": {
+      "Value": "5070000"
+     },
+     "URL": "https://catalog.update.microsoft.com",
+     "Type": 2,
+     "SubType": "Security Update",
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ]
+    },
+    {
+     "Description": {
+      "Value": "Release Notes"
+     },
+     "Type": 5,
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ]
+    }
+   ],
+   "RevisionHistory": [
+    {
+     "Number": "1.0000000000",
+     "Date": "2099-12-08T08:00:00",
+     "Description": {
+      "Value": "Information published."
+     }
+    }
+   ]
+  },
+  {
+   "Title": {
+    "Value": "Microsoft Exchange Server Remote Code Execution Vulnerability"
+   },
+   "Notes": [
+    {
+     "Title": "Categories Mapping",
+     "Type": 7,
+     "Ordinal": "20",
+     "Value": "Microsoft Exchange Server"
+    }
+   ],
+   "CVE": "CVE-2099-0002",
+   "ProductStatuses": [
+    {
+     "ProductID": [
+      "200"
+     ],
+     "Type": 3
+    }
+   ],
+   "Threats": [
+    {
+     "Description": {
+      "Value": "Remote Code Execution"
+     },
+     "ProductID": [
+      "200"
+     ],
+     "Type": 0,
+     "DateSpecified": false
+    },
+    {
+     "Description": {
+      "Value": "Important"
+     },
+     "ProductID": [
+      "200"
+     ],
+     "Type": 3,
+     "DateSpecified": false
+    },
+    {
+     "Description": {
+      "Value": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely;DOS:N/A"
+     },
+     "ProductID": [],
+     "Type": 1,
+     "DateSpecified": false
+    }
+   ],
+   "CVSSScoreSets": [
+    {
+     "BaseScore": 8.1,
+     "TemporalScore": 7.2,
+     "Vector": "CVSS:3.1/UI:N/PR:N/AV:N/AC:H/S:U/C:H/I:H/A:H",
+     "ProductID": [
+      "200"
+     ]
+    }
+   ],
+   "Remediations": [
+    {
+     "Description": {
+      "Value": "5070100"
+     },
+     "URL": "https://catalog.update.microsoft.com",
+     "Type": 2,
+     "SubType": "Security Update",
+     "ProductID": [
+      "200"
+     ]
+    },
+    {
+     "Description": {
+      "Value": "Release Notes"
+     },
+     "Type": 5,
+     "ProductID": [
+      "200"
+     ]
+    }
+   ],
+   "RevisionHistory": [
+    {
+     "Number": "1.0000000000",
+     "Date": "2099-12-08T08:00:00",
+     "Description": {
+      "Value": "Information published."
+     }
+    }
+   ]
+  },
+  {
+   "Title": {
+    "Value": "Windows Example Protocol Remote Code Execution Vulnerability"
+   },
+   "Notes": [
+    {
+     "Title": "Categories Mapping",
+     "Type": 7,
+     "Ordinal": "20",
+     "Value": "Windows Example Protocol"
+    }
+   ],
+   "CVE": "CVE-2099-0003",
+   "ProductStatuses": [
+    {
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "Type": 3
+    }
+   ],
+   "Threats": [
+    {
+     "Description": {
+      "Value": "Remote Code Execution"
+     },
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "Type": 0,
+     "DateSpecified": false
+    },
+    {
+     "Description": {
+      "Value": "Critical"
+     },
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "Type": 3,
+     "DateSpecified": false
+    },
+    {
+     "Description": {
+      "Value": "Publicly Disclosed:Yes;Exploited:No;Latest Software Release:Exploitation More Likely;DOS:N/A"
+     },
+     "ProductID": [],
+     "Type": 1,
+     "DateSpecified": false
+    }
+   ],
+   "CVSSScoreSets": [
+    {
+     "BaseScore": 7.8,
+     "TemporalScore": 6.9,
+     "Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ]
+    }
+   ],
+   "Remediations": [
+    {
+     "Description": {
+      "Value": "5070000"
+     },
+     "URL": "https://catalog.update.microsoft.com",
+     "Type": 2,
+     "SubType": "Security Update",
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ]
+    },
+    {
+     "Description": {
+      "Value": "Release Notes"
+     },
+     "Type": 5,
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ]
+    }
+   ],
+   "RevisionHistory": [
+    {
+     "Number": "1.0000000000",
+     "Date": "2099-12-08T08:00:00",
+     "Description": {
+      "Value": "Information published."
+     }
+    }
+   ]
+  },
+  {
+   "Title": {
+    "Value": "Microsoft Office Remote Code Execution Vulnerability"
+   },
+   "Notes": [
+    {
+     "Title": "Categories Mapping",
+     "Type": 7,
+     "Ordinal": "20",
+     "Value": "Microsoft Office"
+    }
+   ],
+   "CVE": "CVE-2099-0004",
+   "ProductStatuses": [
+    {
+     "ProductID": [
+      "300"
+     ],
+     "Type": 3
+    }
+   ],
+   "Threats": [
+    {
+     "Description": {
+      "Value": "Remote Code Execution"
+     },
+     "ProductID": [
+      "300"
+     ],
+     "Type": 0,
+     "DateSpecified": false
+    },
+    {
+     "Description": {
+      "Value": "Important"
+     },
+     "ProductID": [
+      "300"
+     ],
+     "Type": 3,
+     "DateSpecified": false
+    },
+    {
+     "Description": {
+      "Value": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely;DOS:N/A"
+     },
+     "ProductID": [],
+     "Type": 1,
+     "DateSpecified": false
+    }
+   ],
+   "CVSSScoreSets": [
+    {
+     "BaseScore": 8.8,
+     "TemporalScore": 7.9,
+     "Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+     "ProductID": [
+      "300"
+     ]
+    }
+   ],
+   "Remediations": [
+    {
+     "Description": {
+      "Value": "5070200"
+     },
+     "URL": "https://catalog.update.microsoft.com",
+     "Type": 2,
+     "SubType": "Security Update",
+     "ProductID": [
+      "300"
+     ]
+    },
+    {
+     "Description": {
+      "Value": "Release Notes"
+     },
+     "Type": 5,
+     "ProductID": [
+      "300"
+     ]
+    }
+   ],
+   "RevisionHistory": [
+    {
+     "Number": "1.0000000000",
+     "Date": "2099-12-08T08:00:00",
+     "Description": {
+      "Value": "Information published."
+     }
+    }
+   ]
+  },
+  {
+   "Title": {
+    "Value": "Windows Kernel Elevation of Privilege Vulnerability"
+   },
+   "Notes": [
+    {
+     "Title": "Categories Mapping",
+     "Type": 7,
+     "Ordinal": "20",
+     "Value": "Windows Kernel"
+    }
+   ],
+   "CVE": "CVE-2099-0005",
+   "ProductStatuses": [
+    {
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "Type": 3
+    }
+   ],
+   "Threats": [
+    {
+     "Description": {
+      "Value": "Elevation of Privilege"
+     },
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "Type": 0,
+     "DateSpecified": false
+    },
+    {
+     "Description": {
+      "Value": "Important"
+     },
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "Type": 3,
+     "DateSpecified": false
+    },
+    {
+     "Description": {
+      "Value": "Publicly Disclosed:No;Exploited:Yes;Latest Software Release:Exploitation Detected;DOS:N/A"
+     },
+     "ProductID": [],
+     "Type": 1,
+     "DateSpecified": false
+    }
+   ],
+   "CVSSScoreSets": [
+    {
+     "BaseScore": 7.8,
+     "TemporalScore": 6.9,
+     "Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ]
+    }
+   ],
+   "Remediations": [
+    {
+     "Description": {
+      "Value": "5070000"
+     },
+     "URL": "https://catalog.update.microsoft.com",
+     "Type": 2,
+     "SubType": "Security Update",
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ]
+    },
+    {
+     "Description": {
+      "Value": "Release Notes"
+     },
+     "Type": 5,
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ]
+    }
+   ],
+   "RevisionHistory": [
+    {
+     "Number": "1.0000000000",
+     "Date": "2099-12-08T08:00:00",
+     "Description": {
+      "Value": "Information published."
+     }
+    }
+   ]
+  },
+  {
+   "Title": {
+    "Value": "Windows Example Driver Remote Code Execution Vulnerability"
+   },
+   "Notes": [
+    {
+     "Title": "Categories Mapping",
+     "Type": 7,
+     "Ordinal": "20",
+     "Value": "Windows Example Driver"
+    }
+   ],
+   "CVE": "CVE-2099-0006",
+   "ProductStatuses": [
+    {
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "Type": 3
+    }
+   ],
+   "Threats": [
+    {
+     "Description": {
+      "Value": "Remote Code Execution"
+     },
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "Type": 0,
+     "DateSpecified": false
+    },
+    {
+     "Description": {
+      "Value": "Critical"
+     },
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "Type": 3,
+     "DateSpecified": false
+    },
+    {
+     "Description": {
+      "Value": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely;DOS:N/A"
+     },
+     "ProductID": [],
+     "Type": 1,
+     "DateSpecified": false
+    }
+   ],
+   "CVSSScoreSets": [
+    {
+     "BaseScore": 7.5,
+     "TemporalScore": 6.6,
+     "Vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+     "ProductID": [
+      "102",
+      "103"
+     ]
+    },
+    {
+     "BaseScore": 8.8,
+     "TemporalScore": 7.9,
+     "Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+     "ProductID": [
+      "100",
+      "101",
+      "104"
+     ]
+    }
+   ],
+   "Remediations": [
+    {
+     "Description": {
+      "Value": "5070000"
+     },
+     "URL": "https://catalog.update.microsoft.com",
+     "Type": 2,
+     "SubType": "Security Update",
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ]
+    },
+    {
+     "Description": {
+      "Value": "Release Notes"
+     },
+     "Type": 5,
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ]
+    }
+   ],
+   "RevisionHistory": [
+    {
+     "Number": "1.0000000000",
+     "Date": "2099-12-08T08:00:00",
+     "Description": {
+      "Value": "Information published."
+     }
+    }
+   ]
+  },
+  {
+   "Title": {
+    "Value": "Chromium: CVE-2099-0007 Use after free in Example"
+   },
+   "Notes": [
+    {
+     "Title": "Categories Mapping",
+     "Type": 7,
+     "Ordinal": "20",
+     "Value": "Microsoft Edge (Chromium-based)"
+    }
+   ],
+   "CVE": "CVE-2099-0007",
+   "ProductStatuses": [
+    {
+     "ProductID": [
+      "400"
+     ],
+     "Type": 3
+    }
+   ],
+   "Threats": [
+    {
+     "Description": {
+      "Value": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely;DOS:N/A"
+     },
+     "ProductID": [],
+     "Type": 1,
+     "DateSpecified": false
+    }
+   ],
+   "CVSSScoreSets": [],
+   "Remediations": [
+    {
+     "Description": {
+      "Value": "Release Notes"
+     },
+     "URL": "https://catalog.update.microsoft.com",
+     "Type": 2,
+     "SubType": "Security Update",
+     "ProductID": [
+      "400"
+     ]
+    },
+    {
+     "Description": {
+      "Value": "Release Notes"
+     },
+     "Type": 5,
+     "ProductID": [
+      "400"
+     ]
+    }
+   ],
+   "RevisionHistory": [
+    {
+     "Number": "1.0000000000",
+     "Date": "2099-12-08T08:00:00",
+     "Description": {
+      "Value": "Information published."
+     }
+    }
+   ]
+  },
+  {
+   "Title": {
+    "Value": "Windows Example Spooler Remote Code Execution Vulnerability"
+   },
+   "Notes": [
+    {
+     "Title": "Categories Mapping",
+     "Type": 7,
+     "Ordinal": "20",
+     "Value": "Windows Example Spooler"
+    }
+   ],
+   "CVE": "CVE-2099-0008",
+   "ProductStatuses": [
+    {
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "Type": 3
+    }
+   ],
+   "Threats": [
+    {
+     "Description": {
+      "Value": "Remote Code Execution"
+     },
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "Type": 0,
+     "DateSpecified": false
+    },
+    {
+     "Description": {
+      "Value": "Important"
+     },
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ],
+     "Type": 3,
+     "DateSpecified": false
+    },
+    {
+     "Description": {
+      "Value": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely;DOS:N/A"
+     },
+     "ProductID": [],
+     "Type": 1,
+     "DateSpecified": false
+    }
+   ],
+   "CVSSScoreSets": [
+    {
+     "BaseScore": 8.8,
+     "TemporalScore": 7.9,
+     "Vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ]
+    }
+   ],
+   "Remediations": [
+    {
+     "Description": {
+      "Value": "5070000"
+     },
+     "URL": "https://catalog.update.microsoft.com",
+     "Type": 2,
+     "SubType": "Security Update",
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ]
+    },
+    {
+     "Description": {
+      "Value": "Release Notes"
+     },
+     "Type": 5,
+     "ProductID": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104"
+     ]
+    }
+   ],
+   "RevisionHistory": [
+    {
+     "Number": "1.0000000000",
+     "Date": "2099-12-08T08:00:00",
+     "Description": {
+      "Value": "Information published."
+     }
+    }
+   ]
+  }
+ ]
+}

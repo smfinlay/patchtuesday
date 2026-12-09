@@ -1,0 +1,19 @@
+# Filter used to pick the CVEs that go in each report.
+# A CVE matches only if ALL conditions hold for at least one of its CVSS score sets.
+# CVEs that fail exactly one condition are listed separately as near misses.
+
+[filter]
+# MSRC "Impact" value, compared case-insensitively.
+impact = "Remote Code Execution"
+
+# CVSS base score threshold (inclusive).
+min_base_score = 8.0
+
+# CVSS vector components that must be present with exactly these values.
+# Add or remove keys to tighten or loosen, e.g. AC = "L".
+required_vector = { AV = "N", PR = "N", UI = "N" }
+
+[report]
+# Affected products are listed inline up to this many; beyond that the report
+# shows the product family and a count (the CSVs always have the full list).
+max_products_inline = 4
