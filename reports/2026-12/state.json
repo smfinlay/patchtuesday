@@ -1,15 +1,26 @@
 {
   "counts": {
-    "critical": 30,
-    "disclosed": 0,
-    "exploited": 0,
-    "kev": 1,
-    "matches": 50,
-    "near_misses": 369,
-    "total": 2337
+    "critical": 31,
+    "disclosed": 1,
+    "exploited": 2,
+    "kev": 2,
+    "matches": 51,
+    "near_misses": 382,
+    "total": 2556
   },
-  "current_release_date": "2026-12-09 08:00",
+  "current_release_date": "2026-12-12 01:09",
   "cves": {
+    "CVE-2026-105519": {
+      "base_score": 8.1,
+      "exploited": true,
+      "kev": true,
+      "max_severity": "Critical",
+      "publicly_disclosed": true,
+      "revision": "2",
+      "status": "match",
+      "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C"
+    },
     "CVE-2026-109470": {
       "base_score": 9.6,
       "exploited": false,
@@ -1880,6 +1891,17 @@
       "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C"
     },
+    "CVE-2026-130807": {
+      "base_score": 9.8,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "Apache HTTP Server: mod_ssl UAF in connection shutdown with HTTP/2",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
     "CVE-2026-131661": {
       "base_score": 8.8,
       "exploited": false,
@@ -2276,6 +2298,17 @@
       "title": "Windows Distributed Transaction Coordinator Remote Code Execution Vulnerability",
       "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C"
     },
+    "CVE-2026-137827": {
+      "base_score": 9.8,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "Apache HTTP Server: mod_http2 RCE via host name lookups",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
     "CVE-2026-139915": {
       "base_score": 8.8,
       "exploited": false,
@@ -2319,6 +2352,17 @@
       "status": "near_miss",
       "title": "Visual Studio Code Remote Code Execution Vulnerability",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C"
+    },
+    "CVE-2026-139933": {
+      "base_score": 9.1,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "Microsoft Teams SDK Spoofing Vulnerability",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:U/RL:O/RC:C"
     },
     "CVE-2026-139934": {
       "base_score": 9.8,
@@ -2652,14 +2696,14 @@
     },
     "CVE-2026-142748": {
       "base_score": 9.8,
-      "exploited": false,
+      "exploited": true,
       "kev": true,
       "max_severity": "Critical",
       "publicly_disclosed": false,
       "revision": "1",
       "status": "match",
       "title": ".NET Framework Remote Code Execution Vulnerability",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C"
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C"
     },
     "CVE-2026-142762": {
       "base_score": 8.8,
@@ -2843,7 +2887,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "w1: ds2805: use the bus mutex to talk on the bus",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2854,7 +2898,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "usb: dwc3: gadget: Reject requests to a disabled endpoint",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2865,7 +2909,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "usb: dwc3: gadget: Recover from End Transfer timeout",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2876,7 +2920,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "usb: gadget: u_serial: pin ports while TTYs are installed",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2887,7 +2931,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "usb: gadget: u_serial: fix NULL deref in gs_close() after failed open",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2898,7 +2942,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "usb: gadget: f_midi: fix UAF race during IN request handling",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2909,7 +2953,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "usb: xhci: disable the correct slot on alloc_dev failure",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2920,7 +2964,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "usb: typec: ucsi: Set ucsi->connector before enabling notifications",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2931,7 +2975,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "USB: serial: oti6858: fix the teardown order in close",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2942,7 +2986,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "serial: samsung: put the previous baud clock",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2953,7 +2997,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "serial: 8250_lpss: don't divide by 0 above 6.25 Mbaud",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2964,7 +3008,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "misc: bcm-vk: fix DMA allocation memory leak",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2975,7 +3019,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "comedi: ni_660x: don't poll without a DMA channel",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2986,7 +3030,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "dm-thin: fix data corruption if discard races with regular I/O",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2997,7 +3041,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "dm zoned: do not reclaim a random zone into another random zone",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3008,7 +3052,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "dm snapshot: fix discard writing into the next COW chunk",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3019,7 +3063,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "dm snapshot: split discards on chunk boundaries",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3030,7 +3074,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "dm persistent data: don't leak bufio buffer if find_leaf fails",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3041,7 +3085,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "dm persistent data: don't ignore writeback errors",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3052,7 +3096,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "dm-sysfs: fix misbehavior if kobject_init_and_add fails",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3063,7 +3107,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "dm log userspace: drop the device reference on error",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3085,7 +3129,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "smb: client: validate descriptor headers before query result allocation",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3107,7 +3151,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "smb: client: don't block dying tasks waiting for writeback on fsync",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3118,7 +3162,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "smb: client: compare owner and group SIDs using their encoded lengths",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3129,7 +3173,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "smb: client: bound invalid NTLMSSP signature diagnostic",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3464,6 +3508,17 @@
       "title": "netfilter: nf_dup: preserve guard across NFQUEUE reinjection",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
     },
+    "CVE-2026-143136": {
+      "base_score": 8.1,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Important",
+      "publicly_disclosed": false,
+      "revision": "2",
+      "status": "near_miss",
+      "title": "net: gro: invalidate frag0 after a pull",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
     "CVE-2026-143141": {
       "base_score": 9.8,
       "exploited": false,
@@ -3540,6 +3595,17 @@
       "status": "near_miss",
       "title": "tcp: fix request_sock use-after-free during Fast Open accept()",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
+    },
+    "CVE-2026-143152": {
+      "base_score": 9.8,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "2",
+      "status": "near_miss",
+      "title": "tcp: do not coalesce segments after FIN",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
     },
     "CVE-2026-143153": {
       "base_score": 9.8,
@@ -3771,6 +3837,17 @@
       "status": "near_miss",
       "title": "i40e: xsk: fix multi-buffer XDP_PASS skb construction",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
+    },
+    "CVE-2026-143229": {
+      "base_score": 8.1,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Important",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "libeth: xsk: do not free in-flight frags on XDP_TX completion",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
     },
     "CVE-2026-143230": {
       "base_score": 9.8,
@@ -4564,6 +4641,83 @@
       "title": "Microsoft Excel Remote Code Execution Vulnerability",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C"
     },
+    "CVE-2026-146431": {
+      "base_score": 8.7,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Important",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "Dropbear SSH before 2026.95 allows rapid extraction of private keys over a network, in part because ECDSA signing in libtomcrypt leaks information through timing. This can allow extracting host private keys or user authentication keys, by making a number of connections and observing timing differences. On 32-bit systems about 1500 connections are required, and on 64-bit systems about 1.5 million, for nistp256. The timing difference is feasible to observe over a network. (If Dropbear SSH is linked against libtomcrypt from an OS, then a patched libtomcrypt is required to address this issue.)",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N"
+    },
+    "CVE-2026-147502": {
+      "base_score": 9.8,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "NFS-Ganesha V4.0 through V15.14 Heap Buffer Overflow via NFSACL SETACL xdr_setaclargs",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    "CVE-2026-147660": {
+      "base_score": 9.8,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "Hickory DNS 0.26.0-beta.1 before 0.26.4 DNSSEC Validation Bypass via Cache Hash Collision",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    "CVE-2026-147665": {
+      "base_score": 9.8,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "2",
+      "status": "near_miss",
+      "title": "Hickory DNS 0.26.0-beta.1 before 0.26.4 DNSSEC Validation Bypass via DS/DNSKEY Name Mismatch",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    "CVE-2026-149018": {
+      "base_score": 8.1,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Important",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "SQL injection through values the driver puts into SQL text",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    "CVE-2026-149676": {
+      "base_score": 8.1,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "dnsmasq 2.93 Signal Handler Race Condition in DNSSEC TCP Child Pipe",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    "CVE-2026-149921": {
+      "base_score": 9.1,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Important",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "Improper input validation in GridFS file operations in the MongoDB Python Driver",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H"
+    },
     "CVE-2026-45493": {
       "base_score": 9.9,
       "exploited": false,
@@ -4622,7 +4776,7 @@
   },
   "cvrf_id": "2026-Dec",
   "filter": "AV:N, PR:N, UI:N \u00b7 Impact = Remote Code Execution \u00b7 CVSS base \u2265 8.0",
-  "generated": "2026-12-10 01:01 UTC",
+  "generated": "2026-12-12 10:15 UTC",
   "release_date": "2026-12-08",
   "title": "December 2026"
 }
