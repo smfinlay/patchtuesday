@@ -2,4 +2,4 @@
 
 | Release | Date | Matches | Exploited | KEV | Near misses | Last updated |
 |---|---|---|---|---|---|---|
-| [December 2026](2026-12/report.md) | 2026-12-08 | 51 | 2 | 2 | 382 | 2026-12-12 10:15 UTC |
+| [December 2026](2026-12/report.md) | 2026-12-08 | 50 | 2 | 2 | 392 | 2026-12-16 08:58 UTC |

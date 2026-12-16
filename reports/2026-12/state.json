@@ -1,14 +1,14 @@
 {
   "counts": {
-    "critical": 31,
+    "critical": 30,
     "disclosed": 1,
     "exploited": 2,
     "kev": 2,
-    "matches": 51,
-    "near_misses": 382,
-    "total": 2556
+    "matches": 50,
+    "near_misses": 392,
+    "total": 3012
   },
-  "current_release_date": "2026-12-12 01:09",
+  "current_release_date": "2026-12-16 01:08",
   "cves": {
     "CVE-2026-105519": {
       "base_score": 8.1,
@@ -16,7 +16,7 @@
       "kev": true,
       "max_severity": "Critical",
       "publicly_disclosed": true,
-      "revision": "2",
+      "revision": "2.1",
       "status": "match",
       "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
       "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C"
@@ -31,6 +31,17 @@
       "status": "near_miss",
       "title": "Remote Desktop Client Remote Code Execution Vulnerability",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C"
+    },
+    "CVE-2026-111182": {
+      "base_score": 8.2,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Important",
+      "publicly_disclosed": false,
+      "revision": "3",
+      "status": "near_miss",
+      "title": "JSON Key Substitution Through Hash Collisions",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N"
     },
     "CVE-2026-115488": {
       "base_score": 9.1,
@@ -1176,17 +1187,6 @@
       "title": "Microsoft Office PowerPoint Remote Code Execution Vulnerability",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C"
     },
-    "CVE-2026-130134": {
-      "base_score": 9.8,
-      "exploited": false,
-      "kev": false,
-      "max_severity": "Critical",
-      "publicly_disclosed": false,
-      "revision": "1",
-      "status": "match",
-      "title": "Microsoft Office Visio Remote Code Execution Vulnerability",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C"
-    },
     "CVE-2026-130135": {
       "base_score": 8.8,
       "exploited": false,
@@ -1897,7 +1897,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "1",
+      "revision": "3",
       "status": "near_miss",
       "title": "Apache HTTP Server: mod_ssl UAF in connection shutdown with HTTP/2",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
@@ -2298,13 +2298,24 @@
       "title": "Windows Distributed Transaction Coordinator Remote Code Execution Vulnerability",
       "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C"
     },
+    "CVE-2026-137717": {
+      "base_score": 8.6,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Important",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an unauthenticated attacker can crash the KDC by exhausting its stack, by using many padata elements in an AS-REQ.",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H/E:U"
+    },
     "CVE-2026-137827": {
       "base_score": 9.8,
       "exploited": false,
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "1",
+      "revision": "3",
       "status": "near_miss",
       "title": "Apache HTTP Server: mod_http2 RCE via host name lookups",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
@@ -2887,7 +2898,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "w1: ds2805: use the bus mutex to talk on the bus",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2898,7 +2909,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "usb: dwc3: gadget: Reject requests to a disabled endpoint",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2909,7 +2920,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "usb: dwc3: gadget: Recover from End Transfer timeout",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2920,7 +2931,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "usb: gadget: u_serial: pin ports while TTYs are installed",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2931,7 +2942,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "usb: gadget: u_serial: fix NULL deref in gs_close() after failed open",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2942,7 +2953,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "usb: gadget: f_midi: fix UAF race during IN request handling",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2953,7 +2964,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "usb: xhci: disable the correct slot on alloc_dev failure",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2964,7 +2975,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "usb: typec: ucsi: Set ucsi->connector before enabling notifications",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2975,7 +2986,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "USB: serial: oti6858: fix the teardown order in close",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2986,7 +2997,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "serial: samsung: put the previous baud clock",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -2997,7 +3008,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "serial: 8250_lpss: don't divide by 0 above 6.25 Mbaud",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3008,7 +3019,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "misc: bcm-vk: fix DMA allocation memory leak",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3019,7 +3030,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "comedi: ni_660x: don't poll without a DMA channel",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3030,7 +3041,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "dm-thin: fix data corruption if discard races with regular I/O",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3041,7 +3052,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "dm zoned: do not reclaim a random zone into another random zone",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3052,7 +3063,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "dm snapshot: fix discard writing into the next COW chunk",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3063,7 +3074,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "dm snapshot: split discards on chunk boundaries",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3074,7 +3085,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "dm persistent data: don't leak bufio buffer if find_leaf fails",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3085,7 +3096,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "dm persistent data: don't ignore writeback errors",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3096,7 +3107,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "dm-sysfs: fix misbehavior if kobject_init_and_add fails",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3107,7 +3118,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "dm log userspace: drop the device reference on error",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3118,7 +3129,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "3",
+      "revision": "4",
       "status": "near_miss",
       "title": "smb: client: don't write back through O_DIRECT handles",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3129,7 +3140,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "smb: client: validate descriptor headers before query result allocation",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3140,7 +3151,7 @@
       "kev": false,
       "max_severity": "Important",
       "publicly_disclosed": false,
-      "revision": "2",
+      "revision": "5",
       "status": "near_miss",
       "title": "smb: client: hold server ref while queueing reconnect work",
       "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3151,7 +3162,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "smb: client: don't block dying tasks waiting for writeback on fsync",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3162,7 +3173,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "smb: client: compare owner and group SIDs using their encoded lengths",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3173,7 +3184,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "4",
+      "revision": "5",
       "status": "near_miss",
       "title": "smb: client: bound invalid NTLMSSP signature diagnostic",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3283,7 +3294,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "1",
+      "revision": "5",
       "status": "near_miss",
       "title": "wifi: mac80211_hwsim: ignore non-generic netlink releases",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3294,7 +3305,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "1",
+      "revision": "5",
       "status": "near_miss",
       "title": "tracing/probes: Fix BTF bitfield parsing and out-of-bounds buffer write",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3613,7 +3624,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "2",
+      "revision": "5",
       "status": "near_miss",
       "title": "tcp: free saved_syn after an RCU grace period",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
@@ -3628,6 +3639,17 @@
       "status": "near_miss",
       "title": "tls: only install push_pending_record for a TX context",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
+    },
+    "CVE-2026-143156": {
+      "base_score": 9.8,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "5",
+      "status": "near_miss",
+      "title": "xprtrdma: serialize unmap_sync with xprt_disconnect",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
     },
     "CVE-2026-143158": {
       "base_score": 9.8,
@@ -4487,13 +4509,46 @@
       "title": "udf: validate vat20->lengthHeader and VAT inode size in udf_load_vat()",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U"
     },
+    "CVE-2026-143522": {
+      "base_score": 9.8,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "3",
+      "status": "near_miss",
+      "title": "net: prevent receive header offset overflow during decapsulation",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    "CVE-2026-143540": {
+      "base_score": 8.2,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Important",
+      "publicly_disclosed": false,
+      "revision": "4",
+      "status": "near_miss",
+      "title": "scsi: sd_zbc: Cap zone report count by buffer size",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H"
+    },
+    "CVE-2026-143551": {
+      "base_score": 9.4,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "4",
+      "status": "near_miss",
+      "title": "RDMA/srpt: widen the indirect RDMA context counters",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:H"
+    },
     "CVE-2026-143575": {
       "base_score": 9.1,
       "exploited": false,
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "2",
+      "revision": "4",
       "status": "near_miss",
       "title": "ipvs: validate cport in received sync records",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
@@ -4504,7 +4559,7 @@
       "kev": false,
       "max_severity": "Important",
       "publicly_disclosed": false,
-      "revision": "2",
+      "revision": "3",
       "status": "near_miss",
       "title": "gve: fix RX page refcount overflow from INT_MAX pagecnt_bias",
       "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
@@ -4515,21 +4570,21 @@
       "kev": false,
       "max_severity": "Important",
       "publicly_disclosed": false,
-      "revision": "2",
+      "revision": "3",
       "status": "near_miss",
       "title": "net/mlx5e: SHAMPO: Do not merge packets with different kTLS RX state",
       "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
     },
     "CVE-2026-143754": {
-      "base_score": 8.1,
+      "base_score": 9.8,
       "exploited": false,
       "kev": false,
-      "max_severity": "Important",
+      "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "2",
+      "revision": "4",
       "status": "near_miss",
       "title": "net: bcm4908_enet: order the TX ring index accesses",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
     },
     "CVE-2026-143755": {
       "base_score": 8.1,
@@ -4537,7 +4592,7 @@
       "kev": false,
       "max_severity": "Important",
       "publicly_disclosed": false,
-      "revision": "2",
+      "revision": "4",
       "status": "near_miss",
       "title": "net: bcm4908_enet: publish the buffer address before OWN",
       "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
@@ -4548,7 +4603,7 @@
       "kev": false,
       "max_severity": "Important",
       "publicly_disclosed": false,
-      "revision": "2",
+      "revision": "4",
       "status": "near_miss",
       "title": "net: bcm4908_enet: fix the TX ring wrap",
       "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
@@ -4585,6 +4640,17 @@
       "status": "near_miss",
       "title": "Windows Hyper-V Elevation of Privilege Vulnerability",
       "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H/E:U/RL:O/RC:C"
+    },
+    "CVE-2026-144714": {
+      "base_score": 8.6,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Important",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker can exhaust the memory resources of a KDC via a single request, due to quadratic memory consumption in the process of looking for an alternate cross-realm TGS principal.",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
     },
     "CVE-2026-145312": {
       "base_score": 8.8,
@@ -4685,6 +4751,28 @@
       "title": "Hickory DNS 0.26.0-beta.1 before 0.26.4 DNSSEC Validation Bypass via DS/DNSKEY Name Mismatch",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
     },
+    "CVE-2026-148002": {
+      "base_score": 9.0,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Moderate",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "Chromium CVE-2026-148002: Use after free in Network in Google Chrome",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
+    },
+    "CVE-2026-148058": {
+      "base_score": 9.0,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Low",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "Chromium CVE-2026-148058: Use after free in Network in Google Chrome",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
+    },
     "CVE-2026-149018": {
       "base_score": 8.1,
       "exploited": false,
@@ -4717,6 +4805,17 @@
       "status": "near_miss",
       "title": "Improper input validation in GridFS file operations in the MongoDB Python Driver",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H"
+    },
+    "CVE-2026-150139": {
+      "base_score": 8.1,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Important",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "Gstreamer1-plugins-good: gstreamer1-plugins-good: integer overflow leading to an out-of-bounds write in the iir equalizer plugins",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
     },
     "CVE-2026-45493": {
       "base_score": 9.9,
@@ -4776,7 +4875,7 @@
   },
   "cvrf_id": "2026-Dec",
   "filter": "AV:N, PR:N, UI:N \u00b7 Impact = Remote Code Execution \u00b7 CVSS base \u2265 8.0",
-  "generated": "2026-12-12 10:15 UTC",
+  "generated": "2026-12-16 08:58 UTC",
   "release_date": "2026-12-08",
   "title": "December 2026"
 }

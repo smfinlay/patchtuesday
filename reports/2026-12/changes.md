@@ -46,3 +46,56 @@ First report: 50 matches, 369 near misses.
 - **CVE-2026-149018** added as near miss — SQL injection through values the driver puts into SQL text
 - **CVE-2026-149676** added as near miss — dnsmasq 2.93 Signal Handler Race Condition in DNSSEC TCP Child Pipe
 - **CVE-2026-149921** added as near miss — Improper input validation in GridFS file operations in the MongoDB Python Driver
+
+## 2026-12-16 08:58 UTC
+
+- **CVE-2026-105519** revision: `2` → `2.1`
+- **CVE-2026-111182** added as near miss — JSON Key Substitution Through Hash Collisions
+- **CVE-2026-130134** no longer a match or near miss (was match)
+- **CVE-2026-130807** revision: `1` → `3`
+- **CVE-2026-137717** added as near miss — In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an unauthenticated attacker can crash the KDC by exhausting its stack, by using many padata elements in an AS-REQ.
+- **CVE-2026-137827** revision: `1` → `3`
+- **CVE-2026-142979** revision: `4` → `5`
+- **CVE-2026-142982** revision: `4` → `5`
+- **CVE-2026-142983** revision: `4` → `5`
+- **CVE-2026-142984** revision: `4` → `5`
+- **CVE-2026-142985** revision: `4` → `5`
+- **CVE-2026-142986** revision: `4` → `5`
+- **CVE-2026-142988** revision: `4` → `5`
+- **CVE-2026-142989** revision: `4` → `5`
+- **CVE-2026-142992** revision: `4` → `5`
+- **CVE-2026-142995** revision: `4` → `5`
+- **CVE-2026-143000** revision: `4` → `5`
+- **CVE-2026-143003** revision: `4` → `5`
+- **CVE-2026-143007** revision: `4` → `5`
+- **CVE-2026-143010** revision: `4` → `5`
+- **CVE-2026-143017** revision: `4` → `5`
+- **CVE-2026-143019** revision: `4` → `5`
+- **CVE-2026-143020** revision: `4` → `5`
+- **CVE-2026-143022** revision: `4` → `5`
+- **CVE-2026-143023** revision: `4` → `5`
+- **CVE-2026-143024** revision: `4` → `5`
+- **CVE-2026-143031** revision: `4` → `5`
+- **CVE-2026-143032** revision: `3` → `4`
+- **CVE-2026-143035** revision: `4` → `5`
+- **CVE-2026-143042** revision: `2` → `5`
+- **CVE-2026-143045** revision: `4` → `5`
+- **CVE-2026-143046** revision: `4` → `5`
+- **CVE-2026-143047** revision: `4` → `5`
+- **CVE-2026-143073** revision: `1` → `5`
+- **CVE-2026-143075** revision: `1` → `5`
+- **CVE-2026-143153** revision: `2` → `5`
+- **CVE-2026-143156** added as near miss — xprtrdma: serialize unmap_sync with xprt_disconnect
+- **CVE-2026-143522** added as near miss — net: prevent receive header offset overflow during decapsulation
+- **CVE-2026-143540** added as near miss — scsi: sd_zbc: Cap zone report count by buffer size
+- **CVE-2026-143551** added as near miss — RDMA/srpt: widen the indirect RDMA context counters
+- **CVE-2026-143575** revision: `2` → `4`
+- **CVE-2026-143594** revision: `2` → `3`
+- **CVE-2026-143753** revision: `2` → `3`
+- **CVE-2026-143754** base_score: `8.1` → `9.8`; vector: `CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H` → `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H`; max_severity: `Important` → `Critical`; revision: `2` → `4`
+- **CVE-2026-143755** revision: `2` → `4`
+- **CVE-2026-143757** revision: `2` → `4`
+- **CVE-2026-144714** added as near miss — In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker can exhaust the memory resources of a KDC via a single request, due to quadratic memory consumption in the process of looking for an alternate cross-realm TGS principal.
+- **CVE-2026-148002** added as near miss — Chromium CVE-2026-148002: Use after free in Network in Google Chrome
+- **CVE-2026-148058** added as near miss — Chromium CVE-2026-148058: Use after free in Network in Google Chrome
+- **CVE-2026-150139** added as near miss — Gstreamer1-plugins-good: gstreamer1-plugins-good: integer overflow leading to an out-of-bounds write in the iir equalizer plugins
