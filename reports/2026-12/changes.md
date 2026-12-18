@@ -99,3 +99,106 @@ First report: 50 matches, 369 near misses.
 - **CVE-2026-148002** added as near miss — Chromium CVE-2026-148002: Use after free in Network in Google Chrome
 - **CVE-2026-148058** added as near miss — Chromium CVE-2026-148058: Use after free in Network in Google Chrome
 - **CVE-2026-150139** added as near miss — Gstreamer1-plugins-good: gstreamer1-plugins-good: integer overflow leading to an out-of-bounds write in the iir equalizer plugins
+
+## 2026-12-18 22:59 UTC
+
+- **CVE-2026-115493** added as near miss — Spectre-PHT bypass of hardware AES and GCM
+- **CVE-2026-116375** base_score: `9.1` → `9.8`; vector: `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:U` → `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H`; max_severity: `Important` → `Critical`
+- **CVE-2026-116462** added as near miss — Strict name matching in certificate revocation
+- **CVE-2026-116716** added as near miss — Azure AI Foundry Information Disclosure Vulnerability
+- **CVE-2026-118580** added as near miss — Apache Tomcat: LockOutRealm bypass via leading and/or trailing space
+- **CVE-2026-120506** added as near miss — Out-of-bounds write vulnerability in orjson's compact serializer
+- **CVE-2026-122186** added as near miss — Microsoft Dataverse Elevation of Privilege Vulnerability
+- **CVE-2026-124115** added as near miss — M365 Copilot Information Disclosure Vulnerability
+- **CVE-2026-125148** added as near miss — Microsoft Purview Elevation of Privilege Vulnerability
+- **CVE-2026-130001** revision: `2` → `4`
+- **CVE-2026-135281** added as near miss — Apache Tomcat: AJP response mix-up
+- **CVE-2026-135329** added as near miss — Apache Tomcat: AJP request smuggling
+- **CVE-2026-135902** added as near miss — Apache Tomcat: Remote*Valve invalidAuthenticationWhenDeny no longer triggers authentication
+- **CVE-2026-136767** added as near miss — Apache Tomcat: HTTP request smuggling due to processing of bare LF
+- **CVE-2026-136989** added as near miss — Apache Tomcat: HTTP/2 stream close during async processing can lead to request/response mix-up
+- **CVE-2026-137115** added as near miss — Apache Tomcat: AsyncContext.dispatch() connection leak
+- **CVE-2026-138046** added as near miss — Apache Tomcat: Trailing slash on WebDAV PUT/DELETE/PROPPATCH bypasses exact-path and extension constraints
+- **CVE-2026-140028** added as near miss — Apache Tomcat: TLS-mode cluster accepts unauthenticated channel messages over UDP
+- **CVE-2026-143003** revision: `5` → `6`
+- **CVE-2026-143007** revision: `5` → `6`
+- **CVE-2026-143010** revision: `5` → `6`
+- **CVE-2026-143017** revision: `5` → `6`
+- **CVE-2026-143019** revision: `5` → `6`
+- **CVE-2026-143020** revision: `5` → `6`
+- **CVE-2026-143022** revision: `5` → `6`
+- **CVE-2026-143023** revision: `5` → `6`
+- **CVE-2026-143024** revision: `5` → `6`
+- **CVE-2026-143031** revision: `5` → `6`
+- **CVE-2026-143035** revision: `5` → `6`
+- **CVE-2026-143045** revision: `5` → `6`
+- **CVE-2026-143046** revision: `5` → `6`
+- **CVE-2026-143047** revision: `5` → `6`
+- **CVE-2026-143050** revision: `1` → `6`
+- **CVE-2026-143056** revision: `1` → `6`
+- **CVE-2026-143058** revision: `1` → `6`
+- **CVE-2026-143061** revision: `1` → `6`
+- **CVE-2026-143062** revision: `1` → `6`
+- **CVE-2026-143068** revision: `1` → `6`
+- **CVE-2026-143069** revision: `1` → `6`
+- **CVE-2026-143070** revision: `1` → `6`
+- **CVE-2026-143071** revision: `1` → `6`
+- **CVE-2026-143073** revision: `5` → `6`
+- **CVE-2026-143075** revision: `5` → `6`
+- **CVE-2026-143081** revision: `1` → `6`
+- **CVE-2026-143082** revision: `1` → `6`
+- **CVE-2026-143083** revision: `1` → `6`
+- **CVE-2026-143084** revision: `1` → `6`
+- **CVE-2026-143088** revision: `1` → `6`
+- **CVE-2026-143089** revision: `1` → `6`
+- **CVE-2026-143091** revision: `1` → `6`
+- **CVE-2026-143093** revision: `1` → `6`
+- **CVE-2026-143097** revision: `1` → `6`
+- **CVE-2026-143107** revision: `1` → `6`
+- **CVE-2026-143108** revision: `1` → `6`
+- **CVE-2026-143113** revision: `1` → `6`
+- **CVE-2026-143118** revision: `1` → `6`
+- **CVE-2026-143123** revision: `1` → `6`
+- **CVE-2026-143127** revision: `1` → `6`
+- **CVE-2026-143129** revision: `1` → `6`
+- **CVE-2026-143130** revision: `2` → `6`
+- **CVE-2026-143134** revision: `2` → `6`
+- **CVE-2026-143135** revision: `2` → `6`
+- **CVE-2026-143141** revision: `2` → `6`
+- **CVE-2026-143142** revision: `2` → `6`
+- **CVE-2026-143143** revision: `2` → `6`
+- **CVE-2026-143145** revision: `2` → `6`
+- **CVE-2026-143147** revision: `2` → `6`
+- **CVE-2026-143148** revision: `2` → `6`
+- **CVE-2026-143152** revision: `2` → `6`
+- **CVE-2026-143153** revision: `5` → `6`
+- **CVE-2026-143154** revision: `2` → `6`
+- **CVE-2026-143156** revision: `5` → `6`
+- **CVE-2026-143158** revision: `2` → `6`
+- **CVE-2026-143159** revision: `2` → `6`
+- **CVE-2026-143160** revision: `2` → `6`
+- **CVE-2026-143162** revision: `2` → `6`
+- **CVE-2026-143164** revision: `2` → `6`
+- **CVE-2026-143522** revision: `3` → `5`
+- **CVE-2026-143540** revision: `4` → `5`
+- **CVE-2026-143551** revision: `4` → `5`
+- **CVE-2026-143575** revision: `4` → `5`
+- **CVE-2026-143754** revision: `4` → `5`
+- **CVE-2026-143755** revision: `4` → `5`
+- **CVE-2026-143757** revision: `4` → `5`
+- **CVE-2026-145678** added as near miss — PgBouncer accepts "md5" as password when auth_query returns NULL password
+- **CVE-2026-145679** added as near miss — PgBouncer authentication bypass for replication connections with LDAP HBA rules
+- **CVE-2026-145680** added as near miss — PgBouncer SCRAM authentication accepts empty password
+- **CVE-2026-145952** added as near miss — NFSv4/flexfiles: Hold a device node reference for layoutstats encoding
+- **CVE-2026-145989** added as near miss — smb: client: retry writeback after losing the connection, share or handle
+- **CVE-2026-146029** added as near miss — xfrm: fix selector matching for IPv6 atomic fragments
+- **CVE-2026-146045** added as near miss — nvme: reject a controller type change on reinitialization
+- **CVE-2026-146174** added as near miss — usbip: clear actual_length after a failed receive
+- **CVE-2026-146213** added as near miss — nvmet-tcp: reserve connect header digest and align PDUs
+- **CVE-2026-146221** added as near miss — tcp: do not pass a BPF reqsk to an MPTCP listener
+- **CVE-2026-150139** revision: `1` → `2`
+- **CVE-2026-151128** added as near miss — Module::Load versions before 0.40 for Perl allow code injection through the package, module and import names passed to load_remote and autoload_remote
+- **CVE-2026-151129** added as near miss — Module::Load versions from 0.22 before 0.40 for Perl allow files outside of @INC to be loaded via module names with repeated leading separators
+- **CVE-2026-154165** added as near miss — libexpat through 2.11.0 Out-of-Bounds Write in doProlog via Shared DTD Scaffold
+- **CVE-2026-8246** added as near miss — XML::LibXML versions before 2.0210_11 for Perl abort on an integer overflow when joining more than 2 GiB of SAX character data
+- **CVE-2026-94232** added as near miss — Apache Tomcat: Absolute domain name bypass of strict SNI validation
