@@ -202,3 +202,48 @@ First report: 50 matches, 369 near misses.
 - **CVE-2026-154165** added as near miss — libexpat through 2.11.0 Out-of-Bounds Write in doProlog via Shared DTD Scaffold
 - **CVE-2026-8246** added as near miss — XML::LibXML versions before 2.0210_11 for Perl abort on an integer overflow when joining more than 2 GiB of SAX character data
 - **CVE-2026-94232** added as near miss — Apache Tomcat: Absolute domain name bypass of strict SNI validation
+
+## 2026-12-22 23:55 UTC
+
+- **CVE-2026-118580** revision: `1` → `3`
+- **CVE-2026-135281** revision: `2` → `3`
+- **CVE-2026-135329** revision: `2` → `3`
+- **CVE-2026-135902** revision: `2` → `3`
+- **CVE-2026-136767** revision: `2` → `3`
+- **CVE-2026-136824** added as near miss — Apache Tomcat: WebSocket permessage-deflate LZ77 window de-sync
+- **CVE-2026-136989** revision: `2` → `3`
+- **CVE-2026-137115** revision: `2` → `3`
+- **CVE-2026-138046** revision: `2` → `3`
+- **CVE-2026-140028** revision: `1` → `3`
+- **CVE-2026-143032** revision: `4` → `6`
+- **CVE-2026-143207** revision: `1` → `6`
+- **CVE-2026-143208** revision: `1` → `6`
+- **CVE-2026-143227** revision: `1` → `6`
+- **CVE-2026-143232** revision: `1` → `6`
+- **CVE-2026-143241** revision: `1` → `6`
+- **CVE-2026-143242** revision: `1` → `6`
+- **CVE-2026-143243** revision: `1` → `6`
+- **CVE-2026-143271** revision: `2` → `6`
+- **CVE-2026-143286** revision: `2` → `6`
+- **CVE-2026-143335** revision: `2` → `6`
+- **CVE-2026-143341** revision: `2` → `6`
+- **CVE-2026-143342** revision: `2` → `6`
+- **CVE-2026-143346** revision: `2` → `6`
+- **CVE-2026-143353** revision: `2` → `6`
+- **CVE-2026-143358** revision: `2` → `6`
+- **CVE-2026-143594** revision: `3` → `5`
+- **CVE-2026-146010** added as near miss — mptcp: fix dummy mapping of overlapping segments
+- **CVE-2026-146174** revision: `2` → `4`
+- **CVE-2026-146213** revision: `2` → `4`
+- **CVE-2026-147105** added as near miss — Same-origin policy bypass in the Reader Mode component in Firefox for Android
+- **CVE-2026-147121** added as near miss — Mitigation bypass in the DOM: Web Authentication component
+- **CVE-2026-147123** added as near miss — Mitigation bypass in the DOM: Networking component
+- **CVE-2026-147124** added as near miss — Mitigation bypass in the DOM: Web Authentication component
+- **CVE-2026-147130** added as near miss — Mitigation bypass in the CSS Parsing and Computation component
+- **CVE-2026-147131** added as near miss — Mitigation bypass in the DOM: Core & HTML component
+- **CVE-2026-147383** added as near miss — Wasmtime: cranelift spillslot offsets wrap for very large function frames
+- **CVE-2026-147386** added as near miss — Wasmtime: cranelift: various jump offsets could overflow at extreme ends of ranges.
+- **CVE-2026-151077** added as near miss — Clone versions before 0.53 for Perl leave data held in threads::shared arrays shared with the clone, so writes to the clone change the original
+- **CVE-2026-151078** added as near miss — Clone versions before 0.53 for Perl give new data a stale clone when a tied FETCH frees data already cloned and the new data reuses its address
+- **CVE-2026-151236** added as near miss — Libtalloc: talloc array functions truncate large element counts to 32 bits
+- **CVE-2026-153263** added as near miss — Chromium CVE-2026-153263: Incorrect reference resolution in Desktop in Google Chrome
