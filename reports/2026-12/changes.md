@@ -247,3 +247,25 @@ First report: 50 matches, 369 near misses.
 - **CVE-2026-151078** added as near miss — Clone versions before 0.53 for Perl give new data a stale clone when a tied FETCH frees data already cloned and the new data reuses its address
 - **CVE-2026-151236** added as near miss — Libtalloc: talloc array functions truncate large element counts to 32 bits
 - **CVE-2026-153263** added as near miss — Chromium CVE-2026-153263: Incorrect reference resolution in Desktop in Google Chrome
+
+## 2026-12-23 23:49 UTC
+
+- **CVE-2026-137717** revision: `1` → `4`
+- **CVE-2026-144714** revision: `1` → `4`
+- **CVE-2026-145678** revision: `1` → `2`
+- **CVE-2026-145679** revision: `1` → `2`
+- **CVE-2026-145680** revision: `1` → `2`
+- **CVE-2026-148288** added as near miss — Iperf3: iperf3: unauthenticated remote out-of-bounds write via int64 json to int32 settings truncation
+- **CVE-2026-151077** revision: `1` → `4`
+- **CVE-2026-151078** revision: `1` → `4`
+- **CVE-2026-151128** max_severity: `Important` → `Critical`; revision: `1` → `4`
+- **CVE-2026-151129** revision: `1` → `4`
+- **CVE-2026-155034** added as near miss — Template::Stash::XS versions before 3.107 for Perl read freed memory when code run during a variable lookup frees the value being read
+- **CVE-2026-155035** added as near miss — Template::Provider versions before 3.107 for Perl write and load compiled templates outside COMPILE_DIR via parent-directory elements in a template name
+- **CVE-2026-155036** added as near miss — Template::Plugin::String versions before 3.107 for Perl allow request data passed to String() to select output filters that run code
+- **CVE-2026-155037** added as near miss — Template::App::ttree versions before 3.107 for Perl keep the setuid bit after a failed chown with --preserve and write through destination symlinks with --link
+- **CVE-2026-155040** added as near miss — Template::Directive versions before 3.107 for Perl allow request data to run Perl through a list value in an interpolated variable name
+- **CVE-2026-155041** added as near miss — Template::Stash versions before 3.107 for Perl allow templates to call any loaded Perl function through package-qualified method names
+- **CVE-2026-155042** added as near miss — Template::Parser versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a single-quoted string ending in a backslash
+- **CVE-2026-155046** added as near miss — Template::Stash::XS versions before 3.107 for Perl write below the Perl argument stack when method calls fail during a dotted variable lookup
+- **CVE-2026-92292** added as near miss — Net::SSLeay::Handle versions before 2.00 for Perl allow CRLF injection into the proxy CONNECT request via the host name in make_socket

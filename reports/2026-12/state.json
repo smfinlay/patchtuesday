@@ -5,10 +5,10 @@
     "exploited": 2,
     "kev": 2,
     "matches": 50,
-    "near_misses": 437,
-    "total": 3847
+    "near_misses": 447,
+    "total": 3901
   },
-  "current_release_date": "2026-12-22 08:00",
+  "current_release_date": "2026-12-23 08:00",
   "cves": {
     "CVE-2026-105519": {
       "base_score": 8.1,
@@ -2469,7 +2469,7 @@
       "kev": false,
       "max_severity": "Important",
       "publicly_disclosed": false,
-      "revision": "1",
+      "revision": "4",
       "status": "near_miss",
       "title": "In MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.4, an unauthenticated attacker can crash the KDC by exhausting its stack, by using many padata elements in an AS-REQ.",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H/E:U"
@@ -4834,7 +4834,7 @@
       "kev": false,
       "max_severity": "Important",
       "publicly_disclosed": false,
-      "revision": "1",
+      "revision": "4",
       "status": "near_miss",
       "title": "In MIT krb5 (aka Kerberos 5) before 1.22.4, an authenticated attacker can exhaust the memory resources of a KDC via a single request, due to quadratic memory consumption in the process of looking for an alternate cross-realm TGS principal.",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
@@ -4878,7 +4878,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "1",
+      "revision": "2",
       "status": "near_miss",
       "title": "PgBouncer accepts \"md5\" as password when auth_query returns NULL password",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
@@ -4889,7 +4889,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "1",
+      "revision": "2",
       "status": "near_miss",
       "title": "PgBouncer authentication bypass for replication connections with LDAP HBA rules",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
@@ -4900,7 +4900,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "1",
+      "revision": "2",
       "status": "near_miss",
       "title": "PgBouncer SCRAM authentication accepts empty password",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
@@ -5169,6 +5169,17 @@
       "title": "Chromium CVE-2026-148058: Use after free in Network in Google Chrome",
       "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
     },
+    "CVE-2026-148288": {
+      "base_score": 8.2,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Important",
+      "publicly_disclosed": false,
+      "revision": "2",
+      "status": "near_miss",
+      "title": "Iperf3: iperf3: unauthenticated remote out-of-bounds write via int64 json to int32 settings truncation",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H"
+    },
     "CVE-2026-149018": {
       "base_score": 8.1,
       "exploited": false,
@@ -5219,7 +5230,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "1",
+      "revision": "4",
       "status": "near_miss",
       "title": "Clone versions before 0.53 for Perl leave data held in threads::shared arrays shared with the clone, so writes to the clone change the original",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:H"
@@ -5230,7 +5241,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "1",
+      "revision": "4",
       "status": "near_miss",
       "title": "Clone versions before 0.53 for Perl give new data a stale clone when a tied FETCH frees data already cloned and the new data reuses its address",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
@@ -5239,9 +5250,9 @@
       "base_score": 9.8,
       "exploited": false,
       "kev": false,
-      "max_severity": "Important",
+      "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "1",
+      "revision": "4",
       "status": "near_miss",
       "title": "Module::Load versions before 0.40 for Perl allow code injection through the package, module and import names passed to load_remote and autoload_remote",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
@@ -5252,7 +5263,7 @@
       "kev": false,
       "max_severity": "Critical",
       "publicly_disclosed": false,
-      "revision": "1",
+      "revision": "4",
       "status": "near_miss",
       "title": "Module::Load versions from 0.22 before 0.40 for Perl allow files outside of @INC to be loaded via module names with repeated leading separators",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
@@ -5289,6 +5300,94 @@
       "status": "near_miss",
       "title": "libexpat through 2.11.0 Out-of-Bounds Write in doProlog via Shared DTD Scaffold",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H"
+    },
+    "CVE-2026-155034": {
+      "base_score": 9.1,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "2",
+      "status": "near_miss",
+      "title": "Template::Stash::XS versions before 3.107 for Perl read freed memory when code run during a variable lookup frees the value being read",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
+    },
+    "CVE-2026-155035": {
+      "base_score": 9.8,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "2",
+      "status": "near_miss",
+      "title": "Template::Provider versions before 3.107 for Perl write and load compiled templates outside COMPILE_DIR via parent-directory elements in a template name",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    "CVE-2026-155036": {
+      "base_score": 9.8,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "2",
+      "status": "near_miss",
+      "title": "Template::Plugin::String versions before 3.107 for Perl allow request data passed to String() to select output filters that run code",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    "CVE-2026-155037": {
+      "base_score": 9.1,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "2",
+      "status": "near_miss",
+      "title": "Template::App::ttree versions before 3.107 for Perl keep the setuid bit after a failed chown with --preserve and write through destination symlinks with --link",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
+    },
+    "CVE-2026-155040": {
+      "base_score": 9.8,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "2",
+      "status": "near_miss",
+      "title": "Template::Directive versions before 3.107 for Perl allow request data to run Perl through a list value in an interpolated variable name",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    "CVE-2026-155041": {
+      "base_score": 9.8,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "2",
+      "status": "near_miss",
+      "title": "Template::Stash versions before 3.107 for Perl allow templates to call any loaded Perl function through package-qualified method names",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    "CVE-2026-155042": {
+      "base_score": 9.8,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "2",
+      "status": "near_miss",
+      "title": "Template::Parser versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a single-quoted string ending in a backslash",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    "CVE-2026-155046": {
+      "base_score": 9.1,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "2",
+      "status": "near_miss",
+      "title": "Template::Stash::XS versions before 3.107 for Perl write below the Perl argument stack when method calls fail during a dotted variable lookup",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H"
     },
     "CVE-2026-45493": {
       "base_score": 9.9,
@@ -5356,6 +5455,17 @@
       "title": "XML::LibXML versions before 2.0210_11 for Perl abort on an integer overflow when joining more than 2 GiB of SAX character data",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H/E:U"
     },
+    "CVE-2026-92292": {
+      "base_score": 9.1,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "3",
+      "status": "near_miss",
+      "title": "Net::SSLeay::Handle versions before 2.00 for Perl allow CRLF injection into the proxy CONNECT request via the host name in make_socket",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    },
     "CVE-2026-94232": {
       "base_score": 9.8,
       "exploited": false,
@@ -5370,7 +5480,7 @@
   },
   "cvrf_id": "2026-Dec",
   "filter": "AV:N, PR:N, UI:N \u00b7 Impact = Remote Code Execution \u00b7 CVSS base \u2265 8.0",
-  "generated": "2026-12-22 23:55 UTC",
+  "generated": "2026-12-23 23:49 UTC",
   "release_date": "2026-12-08",
   "title": "December 2026"
 }
