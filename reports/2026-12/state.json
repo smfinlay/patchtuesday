@@ -5,10 +5,10 @@
     "exploited": 2,
     "kev": 2,
     "matches": 50,
-    "near_misses": 447,
-    "total": 3901
+    "near_misses": 450,
+    "total": 4332
   },
-  "current_release_date": "2026-12-23 08:00",
+  "current_release_date": "2026-12-25 01:17",
   "cves": {
     "CVE-2026-105519": {
       "base_score": 8.1,
@@ -5175,7 +5175,7 @@
       "kev": false,
       "max_severity": "Important",
       "publicly_disclosed": false,
-      "revision": "2",
+      "revision": "3",
       "status": "near_miss",
       "title": "Iperf3: iperf3: unauthenticated remote out-of-bounds write via int64 json to int32 settings truncation",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H"
@@ -5389,6 +5389,39 @@
       "title": "Template::Stash::XS versions before 3.107 for Perl write below the Perl argument stack when method calls fail during a dotted variable lookup",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H"
     },
+    "CVE-2026-157527": {
+      "base_score": 8.2,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Important",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "amt: create relay tunnels only from authenticated Updates",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H"
+    },
+    "CVE-2026-157866": {
+      "base_score": 9.8,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Critical",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "LibVNCServer through 0.9.15 Heap Buffer Overflow in Tight Encoder",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    "CVE-2026-157917": {
+      "base_score": 8.2,
+      "exploited": false,
+      "kev": false,
+      "max_severity": "Important",
+      "publicly_disclosed": false,
+      "revision": "1",
+      "status": "near_miss",
+      "title": "OpenJPEG OpenJPIP through 2.5.4 Heap Out-of-Bounds Read via aux_streaming()",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H"
+    },
     "CVE-2026-45493": {
       "base_score": 9.9,
       "exploited": false,
@@ -5480,7 +5513,7 @@
   },
   "cvrf_id": "2026-Dec",
   "filter": "AV:N, PR:N, UI:N \u00b7 Impact = Remote Code Execution \u00b7 CVSS base \u2265 8.0",
-  "generated": "2026-12-23 23:49 UTC",
+  "generated": "2026-12-25 23:30 UTC",
   "release_date": "2026-12-08",
   "title": "December 2026"
 }

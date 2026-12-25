@@ -269,3 +269,10 @@ First report: 50 matches, 369 near misses.
 - **CVE-2026-155042** added as near miss — Template::Parser versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a single-quoted string ending in a backslash
 - **CVE-2026-155046** added as near miss — Template::Stash::XS versions before 3.107 for Perl write below the Perl argument stack when method calls fail during a dotted variable lookup
 - **CVE-2026-92292** added as near miss — Net::SSLeay::Handle versions before 2.00 for Perl allow CRLF injection into the proxy CONNECT request via the host name in make_socket
+
+## 2026-12-25 23:30 UTC
+
+- **CVE-2026-148288** revision: `2` → `3`
+- **CVE-2026-157527** added as near miss — amt: create relay tunnels only from authenticated Updates
+- **CVE-2026-157866** added as near miss — LibVNCServer through 0.9.15 Heap Buffer Overflow in Tight Encoder
+- **CVE-2026-157917** added as near miss — OpenJPEG OpenJPIP through 2.5.4 Heap Out-of-Bounds Read via aux_streaming()
